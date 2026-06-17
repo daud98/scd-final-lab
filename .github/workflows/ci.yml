@@ -1,8 +1,8 @@
 name: CI PipeLine
 
 on:
-	push:
-		branches: [ main, feature/student-module ]
+ push:
+	branches: [ main, feature/student-module ]
 
 jobs:
 	build:
