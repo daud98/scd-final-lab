@@ -1,0 +1,15 @@
+name: CI PipeLine
+
+on:
+	push:
+		branches: [ main, feature/student-module ]
+
+jobs:
+	build:
+		runs-on: ubuntu-latest
+		steps:
+			-name: Checkout repository
+			 uses: actions/checkout@v3
+			 
+			-name: Display a message
+			 run: echo "CI Pipeline Executed Successfully"
